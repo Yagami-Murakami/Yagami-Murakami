@@ -49,6 +49,24 @@
 
 ---
 
+---
+
+### 🕹️ Retrocomputação & Recompilação Estática
+
+Minha frente mais recente: levar jogos clássicos de arcade para consoles portáteis antigos **sem emulação** — o código original do arcade é recompilado estaticamente para código nativo do console, com gráficos e som pelo hardware real. Tudo testado no aparelho de verdade, sem overclock e sem frameskip.
+
+| 🥊 [cps3-dsi](https://github.com/Yagami-Murakami/cps3-dsi) | 🎬 [CineDSi](https://github.com/Yagami-Murakami/CineDSi) |
+| --- | --- |
+| Motor que roda jogos de **CPS-3** no **Nintendo DSi XL**: recompilação estática SH-2 → ARMv5, gráficos pelo hardware 3D do DS e painel de golpes por toque em português. **Street Fighter III: 3rd Strike a 57–59,8 FPS no aparelho real.** | Cliente **Jellyfin** para o **Nintendo DSi XL**: digite seu servidor no próprio console e assista a filmes e séries pelo Wi-Fi, com Quick Connect, legendas e continuar de onde parou. **Vídeo a 24 FPS no hardware real.** |
+| `C` `SH-2 → ARMv5` `Recompilação estática` `Nintendo DSi` | `C` `Jellyfin` `HTTPS` `Nintendo DSi` |
+| [📁 Ver projeto](https://github.com/Yagami-Murakami/cps3-dsi) | [📁 Ver projeto](https://github.com/Yagami-Murakami/CineDSi) |
+
+| 🦖 [Cadillacs-Dinosaurs-Old3DS](https://github.com/Yagami-Murakami/Cadillacs-Dinosaurs-Old3DS) | 💥 [MetalSlug-Old3DS](https://github.com/Yagami-Murakami/MetalSlug-Old3DS) |
+| --- | --- |
+| Recompilação estática de **Cadillacs and Dinosaurs** (CPS-1.5/QSound) para o **Nintendo 3DS original**: M68K e Z80 recompilados para ARM11 nativo, vídeo pela GPU PICA200 e áudio QSound. **58,91 FPS medidos no hardware real, zero frameskip.** | **Metal Slug** (Neo Geo) recompilado estaticamente para o **Nintendo 3DS original**: execução nativa no ARM11, GPU PICA200 e áudio em núcleo dedicado, na resolução e velocidade originais. **~57,7 FPS no aparelho real.** |
+| `C++` `M68K/Z80 → ARM11` `PICA200` `Nintendo 3DS` | `C` `Neo Geo` `Recompilação estática` `Nintendo 3DS` |
+| [📁 Ver projeto](https://github.com/Yagami-Murakami/Cadillacs-Dinosaurs-Old3DS) | [📁 Ver projeto](https://github.com/Yagami-Murakami/MetalSlug-Old3DS) |
+
 ### 📂 Projetos em destaque
 
 | 🤖 [copiloto-vendas-ia](https://github.com/Yagami-Murakami/copiloto-vendas-ia) | 🎮 [nes-js-puro-v11](https://github.com/Yagami-Murakami/nes-js-puro-v11) |
